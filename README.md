@@ -1,6 +1,6 @@
 # Low-Power Wallace Tree Multiplier — 22T Hybrid Full Adder
 
-A low-power 4-bit Wallace Tree multiplier designed in 180 nm CMOS using Cadence Virtuoso. The design features a custom 22-transistor hybrid full adder (HFA) to minimize switching and short-circuit currents, achieving significant power savings while maintaining high performance. This repository includes schematics, netlists, simulation results, and scripts to reproduce the power and delay analysis.
+A low-power 4-bit Wallace Tree multiplier designed in 180 nm CMOS using Cadence Virtuoso. The design features a custom 22-transistor hybrid full adder (HFA) to minimize switching and short-circuit currents, achieving significant power savings while maintaining high performance. 
 
 ---
 
@@ -41,17 +41,12 @@ This project demonstrates a low-power 4-bit Wallace Tree multiplier optimized fo
 
 - `cadence/` — Cadence project files (schematics, netlists, and simulation setups).
 - `results/` — Power/delay tables, waveform screenshots, and analysis plots.
-- `docs/` — Project reports, presentation slides, and related documentation.
-- `scripts/` — Helper scripts for data processing and result generation.
 
 ---
 
 ## Prerequisites
 
 - Cadence Virtuoso (180 nm PDK)
-- Git (for repository management)
-- Python (optional, for data processing scripts)
-
 ---
 
 ## Quick Start — Simulation
@@ -60,7 +55,6 @@ This project demonstrates a low-power 4-bit Wallace Tree multiplier optimized fo
 2. Run the provided simulation setups to verify:
    - **Hybrid Full Adder:** Measure power and delay for the 22T HFA.
    - **Wallace Tree Multiplier:** Simulate the full multiplier and extract power/delay metrics.
-3. Use the scripts in `scripts/` to process simulation results and generate plots.
 
 ---
 
